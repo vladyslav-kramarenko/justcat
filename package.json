@@ -1,0 +1,12 @@
+{
+  "name": "justcat-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/import-media.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
