@@ -3,8 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/import-media.mjs",
-    "deploy": "wrangler deploy"
+    "build": "node scripts/check-site.mjs",
+    "deploy": "wrangler deploy",
+    "test": "node scripts/check-site.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
