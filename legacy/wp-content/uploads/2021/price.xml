@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<yml_catalog date="2021-06-03 10:02">
+  <shop>
+    <name>ФО-П Крамаренко В.І.</name>
+    <company>ФО-П Крамаренко В.І.</company>
+    <url>http://justcat.com.ua/</url>
+    <currencies>
+      <currency id="UAH" rate="1" />
+    </currencies>
+    <categories>
+      <category id="2353">Товари для дому</category>
+      <category id="5296" parentId="2353">Зоотовари</category>
+      <category id="5316" parentId="5296">Туалети, наповнювачі та аксесуари</category>
+      <category id="5317" rz_id="2336637" parentId="5316">Наповнювачі туалетів</category>
+    </categories>
+    <offers>
+      <offer id="95866778" available="true">
+        <name>Наполнитель универсальный 3 кг для кошек, грызунов Just Cat белая гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач універсальний 3 кг для котів, гризунів Just Cat біла гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2019/07/20190718_2103111-1-768x1014.png</picture>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/just_cat_3kg.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный премиум наполнитель для туалета животных. Гранула светлая, чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Благодаря светлой грануле ножки котиков всегда чистые. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+        <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний преміум наповнювач для туалету тварин. Гранула світла, чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Завдяки світлій гранулі ніжки котиків завжди чисті. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>95866778</vendorCode>
+        <param name="Артикул">95866778</param>
+        <currencyId>UAH</currencyId>
+        <price>45</price>
+        <price_old>55</price_old>
+        <param name="Вага" paramid="146392" valueid="1375184">unit="кг">3</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">25</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">3</param>
+        <param name="Об'єм" unit="л" valueid="736897">12</param>
+        <param name="Вид" unit="" valueid="164987">Деревний</param>
+        <param name="Тип" unit="" valueid="165032">Вбирний</param>
+        <param name="Гранули" unit="" valueid="165017">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="" valueid="165067">Без ароматизатору</param>
+        <param name="Особливості" unit="">Контроль запаху</param>
+        <param name="Категорія" unit="">Для кішок</param>
+      </offer>
+      <offer id="60173917" available="true">
+        <name>Наполнитель универсальный 5 кг для кошек, грызунов Just Cat белая гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач універсальний 5 кг для котів, гризунів Just Cat біла гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2019/07/IMG_1306-711x1024.png</picture>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/just_cat_5kg.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный премиум наполнитель для туалета животных. Гранула светлая, чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Благодаря светлой грануле ножки котиков всегда чистые. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+        <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний преміум наповнювач для туалету тварин. Гранула світла, чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Завдяки світлій гранулі ніжки котиків завжди чисті. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>60173917</vendorCode>
+        <param name="Артикул">60173917</param>
+        <currencyId>UAH</currencyId>
+        <price>70</price>
+        <price_old>80</price_old>
+        <param name="Вага" unit="кг">5</param>
+        <param name="Об'єм" unit="л" valueid="736792">20</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">30</param>
+        <param name="Глубина в упаковке (см)" unit="см">10</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">5</param>
+        <param name="Вид" unit="" valueid="164987">Деревний</param>
+        <param name="Тип" unit="" valueid="165032">Вбирний</param>
+        <param name="Гранули" unit="" valueid="165017">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="" valueid="165067">Без ароматизатору</param>
+        <param name="Особливості" unit="">Контроль запаху</param>
+        <param name="Категорія" unit="">Для кішок</param>
+      </offer>
+      <offer id="38056829" available="true">
+        <name>Наполнитель универсальный 15 кг для кошек, грызунов Just Cat белая гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач універсальний 15 кг для котів, гризунів Just Cat біла гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2019/06/15-8-734x1024.png</picture>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/pellets2.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный премиум наполнитель для туалета животных. Гранула светлая, чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Благодаря светлой грануле ножки котиков всегда чистые. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+        <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний преміум наповнювач для туалету тварин. Гранула світла, чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Завдяки світлій гранулі ніжки котиків завжди чисті. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>38056829</vendorCode>
+        <param name="Артикул">38056829</param>
+        <currencyId>UAH</currencyId>
+        <price>200</price>
+        <param name="Вага" unit="кг">15</param>
+        <param name="Об'єм" unit="л">60</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">40</param>
+        <param name="Глубина в упаковке (см)" unit="см">25</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">15</param>
+		<param name="Вид" unit="" valueid="164987">Деревний</param>
+        <param name="Тип" unit="" valueid="165032">Вбирний</param>
+        <param name="Гранули" unit="" valueid="165017">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="" valueid="165067">Без ароматизатору</param>
+        <param name="Особливості" unit="">Контроль запаху</param>
+        <param name="Категорія" unit="">Для кішок</param>
+      </offer>
+      <offer id="43826633" available="true">
+        <name>Наполнитель для кошачьего туалета Just Cat 15 кг Темная гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач для котячого туалету Just Cat 15 кг Темна гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/15_dark.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный наполнитель для туалета животных. Гранула чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+         <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний наповнювач для туалету тварин. Гранула чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>43826633</vendorCode>
+        <param name="Артикул">43826633</param>
+        <currencyId>UAH</currencyId>
+        <price>175</price>
+        <param name="Вага" unit="кг">15</param>
+        <param name="Вид" unit="">Деревний</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">40</param>
+        <param name="Глубина в упаковке (см)" unit="см">25</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">15</param>
+        <param name="Гранули" unit="">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="">Без ароматизатору</param>
+        <param name="Категорія" unit="">Для кішок</param>
+        <param name="Тип" unit="">Вбирний</param>
+      </offer>
+      <offer id="82184455" available="true">
+        <name>Наполнитель универсальный 10 кг для кошек, грызунов Just Cat белая гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач універсальний 10 кг для котів, гризунів Just Cat біла гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <picture>http://justcat.com.ua/wp-content/uploads/2019/06/15-8-734x1024.png</picture>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/pellets2.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный премиум наполнитель для туалета животных. Гранула светлая, чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Благодаря светлой грануле ножки котиков всегда чистые. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+        <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний преміум наповнювач для туалету тварин. Гранула світла, чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Завдяки світлій гранулі ніжки котиків завжди чисті. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>82184455</vendorCode>
+        <param name="Артикул">82184455</param>
+        <currencyId>UAH</currencyId>
+        <price>125</price>
+        <price_old>150</price_old>
+        <param name="Вага" unit="кг">10</param>
+        <param name="Об'єм" unit="л">40</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">30</param>
+        <param name="Глубина в упаковке (см)" unit="см">20</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">10</param>
+        <param name="Вид" unit="" valueid="164987">Деревний</param>
+        <param name="Тип" unit="" valueid="165032">Вбирний</param>
+        <param name="Гранули" unit="" valueid="165017">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="" valueid="165067">Без ароматизатору</param>
+        <param name="Особливості" unit="">Контроль запаху</param>
+        <param name="Категорія" unit="">Для кішок</param>
+      </offer>
+      <offer id="68672171" available="true">
+        <name>Опилки Just Cat 3кг для птиц и грызунов</name>
+        <name_ua>Тирса Just Cat 3кг для птахів і гризунів</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/opilki.jpg</picture>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/06/scale_1200-768x559.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный наполнитель для туалета животных.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+        <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний наповнювач для туалету тварин.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>68672171</vendorCode>
+        <param name="Артикул">68672171</param>
+        <currencyId>UAH</currencyId>
+        <price>40</price>
+        <param name="Вага" unit="кг">3</param>
+        <param name="Об'єм" unit="л">45</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">35</param>
+        <param name="Глубина в упаковке (см)" unit="см">15</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">3</param>
+        <param name="Особливості" unit="">Контроль запаху</param>
+        <param name="Запах" unit="" valueid="165067">Без ароматизатору</param>
+        <param name="Тип" unit="" valueid="165032">Вбирний</param>
+        <param name="Вид" unit="" valueid="164987">Деревний</param>
+      </offer>
+      <offer id="62546830" available="true">
+        <name>Наполнитель универсальный 25 кг для кошек, грызунов Just Cat белая гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач універсальний 25 кг для котів, гризунів Just Cat біла гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2019/06/25-4-768x1024.png</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный премиум наполнитель для туалета животных. Гранула светлая, чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Благодаря светлой грануле ножки котиков всегда чистые. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+        <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний преміум наповнювач для туалету тварин. Гранула світла, чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Завдяки світлій гранулі ніжки котиків завжди чисті. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>62546830</vendorCode>
+        <param name="Артикул">62546830</param>
+        <currencyId>UAH</currencyId>
+        <price>300</price>
+        <param name="Вага" unit="кг">25</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">35</param>
+        <param name="Глубина в упаковке (см)" unit="см">35</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">25</param>
+        <param name="Вид" unit="" valueid="164987">Деревний</param>
+        <param name="Тип" unit="" valueid="165032">Вбирний</param>
+        <param name="Об'єм" unit="л">100</param>
+        <param name="Гранули" unit="" valueid="165017">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="" valueid="165067">Без ароматизатору</param>
+        <param name="Особливості" unit="">Контроль запаху</param>
+        <param name="Категорія" unit="">Для кішок</param>
+    </offer>
+    <offer id="43826634" available="true">
+        <name>Наполнитель для кошачьего туалета Just Cat 10 кг Темная гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач для котячого туалету Just Cat 10 кг Темна гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2021/09/10dark-scaled.jpg</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>0</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный наполнитель для туалета животных. Гранула чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+         <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний наповнювач для туалету тварин. Гранула чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>43826634</vendorCode>
+        <param name="Артикул">43826634</param>
+        <currencyId>UAH</currencyId>
+        <price>150</price>
+        <param name="Вага" unit="кг">10</param>
+        <param name="Вид" unit="">Деревний</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">30</param>
+        <param name="Глубина в упаковке (см)" unit="см">20</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">10</param>
+        <param name="Гранули" unit="">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="">Без ароматизатору</param>
+        <param name="Категорія" unit="">Для кішок</param>
+        <param name="Тип" unit="">Вбирний</param>
+      </offer>
+      <offer id="43826635" available="true">
+        <name>Наполнитель для кошачьего туалета Just Cat 25 кг Темная гранула Древесный впитывающий</name>
+        <name_ua>Наповнювач для котячого туалету Just Cat 25 кг Темна гранула Деревний вбирний</name_ua>
+        <categoryId>5317</categoryId>
+        <country_of_origin>Украина</country_of_origin>
+        <picture>http://justcat.com.ua/wp-content/uploads/2019/06/25-4-768x1024.png</picture>
+        <vendor>Just Cat</vendor>
+        <stock_quantity>100</stock_quantity>
+        <description><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гигиенический древесный наполнитель для туалета животных. Гранула чистая, сухая.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Хорошо впитывает влагу в большом количестве. Запах сосны хорошо перебивает неприятный запах.</p>]]></description>
+         <description_ua><![CDATA[<p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гігієнічний деревний наповнювач для туалету тварин. Гранула чиста, суха.</p><p style="margin-bottom: 12px; padding: 0px; border: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: BlinkMacSystemFont, -apple-system, Arial, &quot;Segoe UI&quot;, Roboto, Helvetica, sans-serif; vertical-align: baseline; color: rgb(51, 51, 51);">Гарно вбирає вологу у великій кількості. Запах сосни добре перебиває неприємний запах.</p>]]></description_ua>
+        <vendorCode>43826635</vendorCode>
+        <param name="Артикул">43826635</param>
+        <currencyId>UAH</currencyId>
+        <price>240</price>
+        <param name="Вага" unit="кг">25</param>
+        <param name="Вид" unit="">Деревний</param>
+        <param name="Высота в упаковке (см)" unit="см" valueid="72950">40</param>
+        <param name="Глубина в упаковке (см)" unit="см">40</param>
+        <param name="Вес в упаковке, кг" unit="кг" valueid="48739">25</param>
+        <param name="Гранули" unit="">Великі (більш ніж 2,5мм)</param>
+        <param name="Запах" unit="">Без ароматизатору</param>
+        <param name="Категорія" unit="">Для кішок</param>
+        <param name="Тип" unit="">Вбирний</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
