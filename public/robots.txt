@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://justcat.com.ua/sitemap.xml
