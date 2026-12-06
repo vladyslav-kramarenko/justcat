@@ -1,0 +1,35 @@
+name: Archive original media
+on:
+  workflow_dispatch:
+  push:
+    branches: [dev]
+    paths:
+      - '.github/workflows/archive-media.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/import-media.mjs
+      - name: Commit verified catalogue images
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/images
+          git diff --cached --quiet || git commit -m "Preserve original Just Cat catalogue and gallery images"
+          git push origin HEAD:dev
+      - name: Archive WordPress media library
+        run: python3 scripts/archive-library.py
+      - name: Commit media library
+        run: |
+          git add archive/media
+          git diff --cached --quiet || git commit -m "Preserve public WordPress media library"
+          git push origin HEAD:dev
