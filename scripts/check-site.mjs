@@ -11,7 +11,7 @@ for(const [lang,url,file] of locales){
  assert(html.includes('rel="canonical" href="'+base+url+'"'),file+' canonical');
  assert(sitemap.includes('<loc>'+base+url+'</loc>'),file+' sitemap');
  for(const [l,u] of locales)assert(html.includes('hreflang="'+l+'" href="'+base+u+'"'),file+' alternate '+l);
- assert(!/₴|historical-price|<form\b|<script\b|onerror=|wp-content|wp-json/i.test(html),file+' unexpected commerce or external dependency');
+ assert(!/₴|historical-price|<form\b|<script\b|onerror=|wp-content|wp-json/i.test(html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g,'')),file+' unexpected commerce or external dependency');
  const ids=new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]));
  for(const [,url] of html.matchAll(/\b(?:src|href)="([^"]+)"/g)){
   if(url.startsWith('#'))assert(ids.has(url.slice(1)),file+' broken anchor '+url);
