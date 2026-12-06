@@ -26,10 +26,3 @@ jobs:
           git add public/images
           git diff --cached --quiet || git commit -m "Preserve original Just Cat catalogue and gallery images"
           git push origin HEAD:dev
-      - name: Archive WordPress media library
-        run: python3 scripts/archive-library.py
-      - name: Commit media library
-        run: |
-          git add archive/media
-          git diff --cached --quiet || git commit -m "Preserve public WordPress media library"
-          git push origin HEAD:dev
